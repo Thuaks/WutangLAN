@@ -1,6 +1,6 @@
 # WutangLAN
 
-A concept website for a fictional internet, CCTV and smart security installer. It is a portfolio project: the company, plans and prices are illustrative.
+A portfolio concept website for an internet, CCTV and smart security installer.
 
 **Live:** https://thuaks.github.io/WutangLAN/
 
